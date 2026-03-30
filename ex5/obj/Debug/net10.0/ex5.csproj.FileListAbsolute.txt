@@ -1,0 +1,14 @@
+C:\Users\User\Desktop\VtorMatriz\ex5\bin\Debug\net10.0\ex5.exe
+C:\Users\User\Desktop\VtorMatriz\ex5\bin\Debug\net10.0\ex5.deps.json
+C:\Users\User\Desktop\VtorMatriz\ex5\bin\Debug\net10.0\ex5.runtimeconfig.json
+C:\Users\User\Desktop\VtorMatriz\ex5\bin\Debug\net10.0\ex5.dll
+C:\Users\User\Desktop\VtorMatriz\ex5\bin\Debug\net10.0\ex5.pdb
+C:\Users\User\Desktop\VtorMatriz\ex5\obj\Debug\net10.0\ex5.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\Desktop\VtorMatriz\ex5\obj\Debug\net10.0\ex5.AssemblyInfoInputs.cache
+C:\Users\User\Desktop\VtorMatriz\ex5\obj\Debug\net10.0\ex5.AssemblyInfo.cs
+C:\Users\User\Desktop\VtorMatriz\ex5\obj\Debug\net10.0\ex5.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\VtorMatriz\ex5\obj\Debug\net10.0\ex5.dll
+C:\Users\User\Desktop\VtorMatriz\ex5\obj\Debug\net10.0\refint\ex5.dll
+C:\Users\User\Desktop\VtorMatriz\ex5\obj\Debug\net10.0\ex5.pdb
+C:\Users\User\Desktop\VtorMatriz\ex5\obj\Debug\net10.0\ex5.genruntimeconfig.cache
+C:\Users\User\Desktop\VtorMatriz\ex5\obj\Debug\net10.0\ref\ex5.dll
